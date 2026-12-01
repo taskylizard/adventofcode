@@ -1,0 +1,20 @@
+#!/usr/bin/env node
+import { execFileSync } from "node:child_process";
+import { readFileSync } from "node:fs";
+
+const path = process.argv[2] ?? new URL("./input.txt", import.meta.url);
+const input = readFileSync(path);
+
+execFileSync("wat2wasm", ["solution.wat", "-o", "solution.wasm"], {
+  cwd: new URL(".", import.meta.url),
+  stdio: "inherit",
+});
+const wasm = readFileSync(new URL("./solution.wasm", import.meta.url));
+const { instance } = await WebAssembly.instantiate(wasm);
+const { memory, partone, parttwo } = instance.exports;
+
+const extraPages = Math.ceil((input.length - memory.buffer.byteLength) / 65_536);
+if (extraPages > 0) memory.grow(extraPages);
+new Uint8Array(memory.buffer).set(input);
+console.log("Part one:", partone(0, input.length).toString());
+console.log("Part two:", parttwo(0, input.length).toString());
