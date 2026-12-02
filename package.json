@@ -5,9 +5,10 @@
   },
   "author": "taskylizard",
   "devDependencies": {
-    "@aockit/cli": "^0.0.4",
-    "@aockit/core": "^0.0.4",
+    "@aockit/cli": "link:../aockit/packages/cli",
+    "@aockit/core": "link:../aockit/packages/core",
     "@types/node": "^22.08.0",
+    "aocjs": "link:../aockit/packages/aocjs",
     "prettier": "^3.3.3",
     "typescript": "^5.6.3"
   },

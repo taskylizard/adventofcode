@@ -1,0 +1,152 @@
+{
+  "year": 2026,
+  "days": {
+    "10": {
+      "part1": {
+        "solved": false,
+        "result": null,
+        "time": null
+      },
+      "part2": {
+        "solved": false,
+        "result": null,
+        "time": null
+      }
+    },
+    "11": {
+      "part1": {
+        "solved": false,
+        "result": null,
+        "time": null
+      },
+      "part2": {
+        "solved": false,
+        "result": null,
+        "time": null
+      }
+    },
+    "12": {
+      "part1": {
+        "solved": false,
+        "result": null,
+        "time": null
+      },
+      "part2": {
+        "solved": false,
+        "result": null,
+        "time": null
+      }
+    },
+    "01": {
+      "config": {
+        "runner": "node run"
+      },
+      "part1": {
+        "solved": true,
+        "result": "392977760",
+        "time": null
+      },
+      "part2": {
+        "solved": true,
+        "result": "93999312",
+        "time": null
+      }
+    },
+    "02": {
+      "part1": {
+        "solved": true,
+        "result": "3546",
+        "time": 0.074501
+      },
+      "part2": {
+        "solved": true,
+        "result": "5761",
+        "time": 0.290599
+      }
+    },
+    "03": {
+      "part1": {
+        "solved": false,
+        "result": null,
+        "time": null
+      },
+      "part2": {
+        "solved": false,
+        "result": null,
+        "time": null
+      }
+    },
+    "04": {
+      "part1": {
+        "solved": false,
+        "result": null,
+        "time": null
+      },
+      "part2": {
+        "solved": false,
+        "result": null,
+        "time": null
+      }
+    },
+    "05": {
+      "part1": {
+        "solved": false,
+        "result": null,
+        "time": null
+      },
+      "part2": {
+        "solved": false,
+        "result": null,
+        "time": null
+      }
+    },
+    "06": {
+      "part1": {
+        "solved": false,
+        "result": null,
+        "time": null
+      },
+      "part2": {
+        "solved": false,
+        "result": null,
+        "time": null
+      }
+    },
+    "07": {
+      "part1": {
+        "solved": false,
+        "result": null,
+        "time": null
+      },
+      "part2": {
+        "solved": false,
+        "result": null,
+        "time": null
+      }
+    },
+    "08": {
+      "part1": {
+        "solved": false,
+        "result": null,
+        "time": null
+      },
+      "part2": {
+        "solved": false,
+        "result": null,
+        "time": null
+      }
+    },
+    "09": {
+      "part1": {
+        "solved": false,
+        "result": null,
+        "time": null
+      },
+      "part2": {
+        "solved": false,
+        "result": null,
+        "time": null
+      }
+    }
+  }
+}

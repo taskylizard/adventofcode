@@ -1,4 +1,4 @@
-import { run } from "aocity";
+import { run } from "@aockit/core";
 type Node<T> = T & {
   isInit?: boolean;
   isExit?: boolean;
@@ -147,9 +147,9 @@ export function solvePart2(input: string): number {
 }
 run({
   part1(context) {
-    return solvePart1(context.input);
+    return solvePart1(context.raw);
   },
   part2(context) {
-    return solvePart2(context.input);
+    return solvePart2(context.raw);
   },
 });

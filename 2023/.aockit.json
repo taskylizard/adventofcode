@@ -1,329 +1,361 @@
 {
   "year": 2023,
   "days": {
-    "1": {
-      "runner": null,
+    "10": {
+      "part1": {
+        "solved": true,
+        "result": "6738",
+        "time": null
+      },
+      "part2": {
+        "solved": true,
+        "result": "579",
+        "time": null
+      },
+      "config": {
+        "runner": "cargo run"
+      }
+    },
+    "11": {
+      "part1": {
+        "solved": true,
+        "result": "9805264",
+        "time": null
+      },
+      "part2": {
+        "solved": true,
+        "result": "779032247216",
+        "time": null
+      },
+      "config": {
+        "runner": "cargo run"
+      }
+    },
+    "12": {
+      "part1": {
+        "solved": true,
+        "result": "7633",
+        "time": null
+      },
+      "part2": {
+        "solved": true,
+        "result": "23903579139437",
+        "time": null
+      },
+      "config": {
+        "runner": "cargo run"
+      }
+    },
+    "13": {
+      "part1": {
+        "solved": true,
+        "result": "39939",
+        "time": null
+      },
+      "part2": {
+        "solved": true,
+        "result": "32069",
+        "time": null
+      },
+      "config": {
+        "runner": "python3 day.py"
+      }
+    },
+    "14": {
+      "part1": {
+        "solved": true,
+        "result": "106648",
+        "time": null
+      },
+      "part2": {
+        "solved": true,
+        "result": "87700",
+        "time": null
+      },
+      "config": {
+        "runner": "python3 day.py"
+      }
+    },
+    "15": {
+      "part1": {
+        "solved": true,
+        "result": "520500",
+        "time": null
+      },
+      "part2": {
+        "solved": true,
+        "result": "213097",
+        "time": null
+      },
+      "config": {
+        "runner": "gleam run"
+      }
+    },
+    "16": {
+      "part1": {
+        "solved": true,
+        "result": "7939",
+        "time": 6.846168
+      },
+      "part2": {
+        "solved": true,
+        "result": "8318",
+        "time": 858.865871
+      }
+    },
+    "17": {
+      "part1": {
+        "solved": true,
+        "result": "953",
+        "time": null
+      },
+      "part2": {
+        "solved": true,
+        "result": "1180",
+        "time": null
+      },
+      "config": {
+        "runner": "cargo run"
+      }
+    },
+    "18": {
+      "part1": {
+        "solved": true,
+        "result": "39039",
+        "time": null
+      },
+      "part2": {
+        "solved": true,
+        "result": "44644464596918",
+        "time": null
+      },
+      "config": {
+        "runner": "elixir day.exs"
+      }
+    },
+    "19": {
+      "part1": {
+        "solved": true,
+        "result": "362930",
+        "time": null
+      },
+      "part2": {
+        "solved": true,
+        "result": "116365820987729",
+        "time": null
+      },
+      "config": {
+        "runner": "crystal run day.cr"
+      }
+    },
+    "20": {
+      "part1": {
+        "solved": true,
+        "result": "684125385",
+        "time": null
+      },
+      "part2": {
+        "solved": true,
+        "result": "225872806380073",
+        "time": null
+      },
+      "config": {
+        "runner": "cargo run"
+      }
+    },
+    "21": {
+      "part1": {
+        "solved": true,
+        "result": "3682",
+        "time": null
+      },
+      "part2": {
+        "solved": true,
+        "result": "609012263058042",
+        "time": null
+      },
+      "config": {
+        "runner": "cargo run"
+      }
+    },
+    "22": {
+      "part1": {
+        "solved": true,
+        "result": "421",
+        "time": null
+      },
+      "part2": {
+        "solved": true,
+        "result": "39247",
+        "time": null
+      },
+      "config": {
+        "runner": "cargo run"
+      }
+    },
+    "23": {
+      "part1": {
+        "solved": true,
+        "result": "2206",
+        "time": null
+      },
+      "part2": {
+        "solved": true,
+        "result": "6490",
+        "time": null
+      },
+      "config": {
+        "runner": "node"
+      }
+    },
+    "24": {
+      "part1": {
+        "solved": true,
+        "result": "20336",
+        "time": null
+      },
+      "part2": {
+        "solved": true,
+        "result": "677656046662770",
+        "time": null
+      },
+      "config": {
+        "runner": "python3 day.py"
+      }
+    },
+    "25": {
+      "part1": {
+        "solved": true,
+        "result": "547080",
+        "time": null
+      },
+      "part2": {
+        "solved": true,
+        "result": null,
+        "time": null
+      },
+      "config": {
+        "runner": "cargo run"
+      }
+    },
+    "01": {
       "part1": {
         "solved": true,
         "result": "55607",
-        "time": null
+        "time": 0.357937
       },
       "part2": {
         "solved": true,
         "result": "55291",
-        "time": null
+        "time": 0.97831
       }
     },
-    "2": {
-      "runner": null,
+    "02": {
       "part1": {
         "solved": true,
-        "result": null,
+        "result": "2449",
+        "time": 0.373491
+      },
+      "part2": {
+        "solved": true,
+        "result": "63981",
+        "time": 0.226438
+      }
+    },
+    "03": {
+      "part1": {
+        "solved": true,
+        "result": "538046",
+        "time": 1.806332
+      },
+      "part2": {
+        "solved": true,
+        "result": "81709807",
+        "time": 2.454088
+      }
+    },
+    "04": {
+      "part1": {
+        "solved": true,
+        "result": "25183",
         "time": null
       },
       "part2": {
         "solved": true,
-        "result": null,
+        "result": "5667240",
         "time": null
+      },
+      "config": {
+        "runner": "crystal run day.cr"
       }
     },
-    "3": {
-      "runner": null,
+    "05": {
       "part1": {
         "solved": true,
-        "result": null,
+        "result": "324724204",
         "time": null
       },
       "part2": {
         "solved": true,
-        "result": null,
+        "result": "104070862",
         "time": null
+      },
+      "config": {
+        "runner": "crystal run day.cr"
       }
     },
-    "4": {
-      "runner": "crystal run day.cr",
+    "06": {
       "part1": {
         "solved": true,
-        "result": null,
+        "result": "220320",
         "time": null
       },
       "part2": {
         "solved": true,
-        "result": null,
+        "result": "34454850",
         "time": null
+      },
+      "config": {
+        "runner": "crystal run day.cr"
       }
     },
-    "5": {
-      "runner": null,
+    "07": {
       "part1": {
         "solved": true,
-        "result": null,
+        "result": "248396258",
+        "time": 2.83491
+      },
+      "part2": {
+        "solved": true,
+        "result": "246436046",
+        "time": 1.660814
+      }
+    },
+    "08": {
+      "part1": {
+        "solved": true,
+        "result": "20093",
+        "time": 2.510478
+      },
+      "part2": {
+        "solved": true,
+        "result": "22103062509257",
+        "time": 9.212961
+      }
+    },
+    "09": {
+      "part1": {
+        "solved": true,
+        "result": "2038472161",
         "time": null
       },
       "part2": {
         "solved": true,
-        "result": null,
-        "time": null
-      }
-    },
-    "6": {
-      "runner": null,
-      "part1": {
-        "solved": true,
-        "result": null,
+        "result": "1091",
         "time": null
       },
-      "part2": {
-        "solved": true,
-        "result": null,
-        "time": null
-      }
-    },
-    "7": {
-      "runner": null,
-      "part1": {
-        "solved": true,
-        "result": null,
-        "time": null
-      },
-      "part2": {
-        "solved": true,
-        "result": null,
-        "time": null
-      }
-    },
-    "8": {
-      "runner": null,
-      "part1": {
-        "solved": true,
-        "result": null,
-        "time": null
-      },
-      "part2": {
-        "solved": true,
-        "result": null,
-        "time": null
-      }
-    },
-    "9": {
-      "runner": "go run main.go",
-      "part1": {
-        "solved": true,
-        "result": null,
-        "time": null
-      },
-      "part2": {
-        "solved": true,
-        "result": null,
-        "time": null
-      }
-    },
-    "10": {
-      "runner": "cargo run",
-      "part1": {
-        "solved": true,
-        "result": null,
-        "time": null
-      },
-      "part2": {
-        "solved": true,
-        "result": null,
-        "time": null
-      }
-    },
-    "11": {
-      "runner": "cargo run",
-      "part1": {
-        "solved": true,
-        "result": null,
-        "time": null
-      },
-      "part2": {
-        "solved": true,
-        "result": null,
-        "time": null
-      }
-    },
-    "12": {
-      "runner": "cargo run",
-      "part1": {
-        "solved": true,
-        "result": null,
-        "time": null
-      },
-      "part2": {
-        "solved": true,
-        "result": null,
-        "time": null
-      }
-    },
-    "13": {
-      "runner": "python3 day.py",
-      "part1": {
-        "solved": true,
-        "result": null,
-        "time": null
-      },
-      "part2": {
-        "solved": true,
-        "result": null,
-        "time": null
-      }
-    },
-    "14": {
-      "runner": "python3 day.py",
-      "part1": {
-        "solved": true,
-        "result": null,
-        "time": null
-      },
-      "part2": {
-        "solved": true,
-        "result": null,
-        "time": null
-      }
-    },
-    "15": {
-      "runner": "gleam run",
-      "part1": {
-        "solved": true,
-        "result": null,
-        "time": null
-      },
-      "part2": {
-        "solved": true,
-        "result": null,
-        "time": null
-      }
-    },
-    "16": {
-      "runner": null,
-      "part1": {
-        "solved": true,
-        "result": null,
-        "time": null
-      },
-      "part2": {
-        "solved": true,
-        "result": null,
-        "time": null
-      }
-    },
-    "17": {
-      "runner": "cargo run",
-      "part1": {
-        "solved": true,
-        "result": null,
-        "time": null
-      },
-      "part2": {
-        "solved": true,
-        "result": null,
-        "time": null
-      }
-    },
-    "18": {
-      "runner": "elixir day.exs",
-      "part1": {
-        "solved": true,
-        "result": null,
-        "time": null
-      },
-      "part2": {
-        "solved": true,
-        "result": null,
-        "time": null
-      }
-    },
-    "19": {
-      "runner": "crystal run day.cr",
-      "part1": {
-        "solved": true,
-        "result": null,
-        "time": null
-      },
-      "part2": {
-        "solved": true,
-        "result": null,
-        "time": null
-      }
-    },
-    "20": {
-      "runner": "cargo run",
-      "part1": {
-        "solved": true,
-        "result": null,
-        "time": null
-      },
-      "part2": {
-        "solved": true,
-        "result": null,
-        "time": null
-      }
-    },
-    "21": {
-      "runner": "cargo run",
-      "part1": {
-        "solved": true,
-        "result": null,
-        "time": null
-      },
-      "part2": {
-        "solved": true,
-        "result": null,
-        "time": null
-      }
-    },
-    "22": {
-      "runner": "cargo run",
-      "part1": {
-        "solved": true,
-        "result": null,
-        "time": null
-      },
-      "part2": {
-        "solved": true,
-        "result": null,
-        "time": null
-      }
-    },
-    "23": {
-      "runner": "go run main.go",
-      "part1": {
-        "solved": true,
-        "result": null,
-        "time": null
-      },
-      "part2": {
-        "solved": true,
-        "result": null,
-        "time": null
-      }
-    },
-    "24": {
-      "runner": "python3 day.py",
-      "part1": {
-        "solved": true,
-        "result": null,
-        "time": null
-      },
-      "part2": {
-        "solved": true,
-        "result": null,
-        "time": null
-      }
-    },
-    "25": {
-      "runner": "cargo run",
-      "part1": {
-        "solved": true,
-        "result": null,
-        "time": null
-      },
-      "part2": {
-        "solved": true,
-        "result": null,
-        "time": null
+      "config": {
+        "runner": "go run main.go"
       }
     }
   }

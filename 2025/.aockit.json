@@ -1,0 +1,179 @@
+{
+  "year": 2025,
+  "days": {
+    "10": {
+      "config": {
+        "runner": "node index.ts"
+      },
+      "part1": {
+        "solved": true,
+        "result": "512",
+        "time": null
+      },
+      "part2": {
+        "solved": true,
+        "result": "19857",
+        "time": null
+      }
+    },
+    "11": {
+      "part1": {
+        "solved": false,
+        "result": null,
+        "time": null
+      },
+      "part2": {
+        "solved": false,
+        "result": null,
+        "time": null
+      }
+    },
+    "12": {
+      "part1": {
+        "solved": false,
+        "result": null,
+        "time": null
+      },
+      "part2": {
+        "solved": false,
+        "result": null,
+        "time": null
+      }
+    },
+    "01": {
+      "config": {
+        "runner": "dotnet run --project 01.fsproj"
+      },
+      "part1": {
+        "solved": true,
+        "result": "1089",
+        "time": null
+      },
+      "part2": {
+        "solved": true,
+        "result": "6530",
+        "time": null
+      }
+    },
+    "02": {
+      "config": {
+        "runner": "node solution.ts"
+      },
+      "part1": {
+        "solved": true,
+        "result": "26255179562",
+        "time": null
+      },
+      "part2": {
+        "solved": true,
+        "result": "31680313976",
+        "time": null
+      }
+    },
+    "03": {
+      "config": {
+        "runner": "bash run.sh"
+      },
+      "part1": {
+        "solved": true,
+        "result": "16858",
+        "time": null
+      },
+      "part2": {
+        "solved": true,
+        "result": "167549941654721",
+        "time": null
+      }
+    },
+    "04": {
+      "config": {
+        "runner": "bash build.sh"
+      },
+      "part1": {
+        "solved": true,
+        "result": "1346",
+        "time": null
+      },
+      "part2": {
+        "solved": true,
+        "result": "8493",
+        "time": null
+      }
+    },
+    "05": {
+      "config": {
+        "runner": "crystal run day05.cr"
+      },
+      "part1": {
+        "solved": true,
+        "result": "707",
+        "time": null
+      },
+      "part2": {
+        "solved": true,
+        "result": "361615643045059",
+        "time": null
+      }
+    },
+    "06": {
+      "config": {
+        "runner": "node solution.ts"
+      },
+      "part1": {
+        "solved": true,
+        "result": "4693419406682",
+        "time": null
+      },
+      "part2": {
+        "solved": true,
+        "result": "9029931401920",
+        "time": null
+      }
+    },
+    "07": {
+      "config": {
+        "runner": "cargo run --release"
+      },
+      "part1": {
+        "solved": true,
+        "result": "1541",
+        "time": null
+      },
+      "part2": {
+        "solved": true,
+        "result": "80158285728929",
+        "time": null
+      }
+    },
+    "08": {
+      "config": {
+        "runner": "cargo run --release"
+      },
+      "part1": {
+        "solved": true,
+        "result": "75680",
+        "time": null
+      },
+      "part2": {
+        "solved": true,
+        "result": "8995844880",
+        "time": null
+      }
+    },
+    "09": {
+      "config": {
+        "runner": "uv run main.py"
+      },
+      "part1": {
+        "solved": true,
+        "result": "4765757080",
+        "time": null
+      },
+      "part2": {
+        "solved": true,
+        "result": "1498673376",
+        "time": null
+      }
+    }
+  }
+}

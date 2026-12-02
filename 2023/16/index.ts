@@ -1,4 +1,4 @@
-import { run } from "aocity";
+import { run } from "@aockit/core";
 
 const _ = (rawInput: string) => rawInput.split("\n").map((line) => line.split(""));
 
@@ -112,10 +112,10 @@ const exampleInput = `.|...\\....
 ..//.|....`;
 
 run({
-  part1({ input }) {
+  part1({ raw: input }) {
     return part1(_(input));
   },
-  part2({ input }) {
+  part2({ raw: input }) {
     return part2(_(input));
   },
   tests: [
@@ -123,7 +123,7 @@ run({
       name: "Part 1 example",
       input: exampleInput,
       expected: 46,
-      solution({ input }) {
+      solution({ raw: input }) {
         return part1(_(input));
       },
     },
@@ -131,7 +131,7 @@ run({
       name: "Part 2 example",
       input: exampleInput,
       expected: 51,
-      solution({ input }) {
+      solution({ raw: input }) {
         return part2(_(input));
       },
     },

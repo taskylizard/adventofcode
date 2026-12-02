@@ -1,126 +1,7 @@
 {
   "year": 2024,
-  "builder": null,
   "days": {
-    "1": {
-      "runner": null,
-      "part1": {
-        "solved": false,
-        "result": null,
-        "time": null
-      },
-      "part2": {
-        "solved": false,
-        "result": null,
-        "time": null
-      }
-    },
-    "2": {
-      "runner": null,
-      "part1": {
-        "solved": false,
-        "result": null,
-        "time": null
-      },
-      "part2": {
-        "solved": false,
-        "result": null,
-        "time": null
-      }
-    },
-    "3": {
-      "runner": null,
-      "part1": {
-        "solved": false,
-        "result": null,
-        "time": null
-      },
-      "part2": {
-        "solved": false,
-        "result": null,
-        "time": null
-      }
-    },
-    "4": {
-      "runner": "cargo run",
-      "part1": {
-        "solved": false,
-        "result": null,
-        "time": null
-      },
-      "part2": {
-        "solved": false,
-        "result": null,
-        "time": null
-      }
-    },
-    "5": {
-      "runner": "cargo run\n",
-      "part1": {
-        "solved": false,
-        "result": null,
-        "time": null
-      },
-      "part2": {
-        "solved": false,
-        "result": null,
-        "time": null
-      }
-    },
-    "6": {
-      "runner": "cargo run\n",
-      "part1": {
-        "solved": false,
-        "result": null,
-        "time": null
-      },
-      "part2": {
-        "solved": false,
-        "result": null,
-        "time": null
-      }
-    },
-    "7": {
-      "runner": null,
-      "part1": {
-        "solved": false,
-        "result": null,
-        "time": null
-      },
-      "part2": {
-        "solved": false,
-        "result": null,
-        "time": null
-      }
-    },
-    "8": {
-      "runner": null,
-      "part1": {
-        "solved": false,
-        "result": null,
-        "time": null
-      },
-      "part2": {
-        "solved": false,
-        "result": null,
-        "time": null
-      }
-    },
-    "9": {
-      "runner": null,
-      "part1": {
-        "solved": false,
-        "result": null,
-        "time": null
-      },
-      "part2": {
-        "solved": false,
-        "result": null,
-        "time": null
-      }
-    },
     "10": {
-      "runner": null,
       "part1": {
         "solved": false,
         "result": null,
@@ -133,7 +14,6 @@
       }
     },
     "11": {
-      "runner": null,
       "part1": {
         "solved": false,
         "result": null,
@@ -146,7 +26,6 @@
       }
     },
     "12": {
-      "runner": null,
       "part1": {
         "solved": false,
         "result": null,
@@ -159,7 +38,6 @@
       }
     },
     "13": {
-      "runner": null,
       "part1": {
         "solved": false,
         "result": null,
@@ -172,7 +50,6 @@
       }
     },
     "14": {
-      "runner": null,
       "part1": {
         "solved": false,
         "result": null,
@@ -185,7 +62,6 @@
       }
     },
     "15": {
-      "runner": null,
       "part1": {
         "solved": false,
         "result": null,
@@ -198,7 +74,6 @@
       }
     },
     "16": {
-      "runner": null,
       "part1": {
         "solved": false,
         "result": null,
@@ -211,7 +86,6 @@
       }
     },
     "17": {
-      "runner": null,
       "part1": {
         "solved": false,
         "result": null,
@@ -224,7 +98,6 @@
       }
     },
     "18": {
-      "runner": null,
       "part1": {
         "solved": false,
         "result": null,
@@ -237,7 +110,6 @@
       }
     },
     "19": {
-      "runner": null,
       "part1": {
         "solved": false,
         "result": null,
@@ -250,7 +122,6 @@
       }
     },
     "20": {
-      "runner": null,
       "part1": {
         "solved": false,
         "result": null,
@@ -263,7 +134,6 @@
       }
     },
     "21": {
-      "runner": null,
       "part1": {
         "solved": false,
         "result": null,
@@ -276,7 +146,6 @@
       }
     },
     "22": {
-      "runner": null,
       "part1": {
         "solved": false,
         "result": null,
@@ -289,7 +158,6 @@
       }
     },
     "23": {
-      "runner": null,
       "part1": {
         "solved": false,
         "result": null,
@@ -302,7 +170,6 @@
       }
     },
     "24": {
-      "runner": null,
       "part1": {
         "solved": false,
         "result": null,
@@ -315,7 +182,123 @@
       }
     },
     "25": {
-      "runner": null,
+      "part1": {
+        "solved": false,
+        "result": null,
+        "time": null
+      },
+      "part2": {
+        "solved": false,
+        "result": null,
+        "time": null
+      }
+    },
+    "01": {
+      "part1": {
+        "solved": true,
+        "result": "1889772",
+        "time": 0.734973
+      },
+      "part2": {
+        "solved": true,
+        "result": "23228917",
+        "time": 0.577034
+      }
+    },
+    "02": {
+      "part1": {
+        "solved": true,
+        "result": "269",
+        "time": 0.624008
+      },
+      "part2": {
+        "solved": true,
+        "result": "337",
+        "time": 1.651309
+      }
+    },
+    "03": {
+      "part1": {
+        "solved": true,
+        "result": "166630675",
+        "time": null
+      },
+      "part2": {
+        "solved": true,
+        "result": "93465710",
+        "time": null
+      }
+    },
+    "04": {
+      "part1": {
+        "solved": true,
+        "result": "2551",
+        "time": null
+      },
+      "part2": {
+        "solved": true,
+        "result": "1985",
+        "time": null
+      },
+      "config": {
+        "runner": "cargo run"
+      }
+    },
+    "05": {
+      "part1": {
+        "solved": true,
+        "result": "5166",
+        "time": null
+      },
+      "part2": {
+        "solved": true,
+        "result": "4679",
+        "time": null
+      },
+      "config": {
+        "runner": "cargo run"
+      }
+    },
+    "06": {
+      "part1": {
+        "solved": true,
+        "result": "5067",
+        "time": null
+      },
+      "part2": {
+        "solved": true,
+        "result": "1793",
+        "time": null
+      },
+      "config": {
+        "runner": "cargo run"
+      }
+    },
+    "07": {
+      "part1": {
+        "solved": true,
+        "result": "5512534574980",
+        "time": 6.549845
+      },
+      "part2": {
+        "solved": true,
+        "result": "328790210468594",
+        "time": 474.365895
+      }
+    },
+    "08": {
+      "part1": {
+        "solved": true,
+        "result": "303",
+        "time": 2.069682
+      },
+      "part2": {
+        "solved": true,
+        "result": "1045",
+        "time": 1.37184
+      }
+    },
+    "09": {
       "part1": {
         "solved": false,
         "result": null,
